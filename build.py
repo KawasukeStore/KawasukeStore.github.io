@@ -1364,6 +1364,56 @@ def load_llmo(a):
             T[lg].update(d.get("T", {}))
 
 
+def load_ai_score(a):
+    """i18n/<slug>.aiscore.json（「AIおすすめ度」の解説。全言語）を読み込み、主な機能にも1行足す。"""
+    path = ROOT / "i18n" / f"{a['slug']}.aiscore.json"
+    if not path.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    a["ai_score"] = data
+    for lg, feats in a["features"].items():
+        if lg in data and data[lg].get("feature"):
+            feats.append(data[lg]["feature"])
+
+
+def ai_score_html(a, lang, r):
+    """「AIおすすめ度」の解説欄。画面は言語ごとのスクリーンショット（screens/ai-score/<言語>-<番号>.jpg）。"""
+    x = a.get("ai_score")
+    if not x or lang not in x:
+        return ""
+    d = x[lang]
+    alt_img = x.get("img", {}).get(lang, {})
+    shots = "".join(f"""
+        <li class="update-step">
+          <figure class="phone phone-sm"><img src="{r}assets/screens/ai-score/{alt_img.get(str(i + 1), f'{lang}-{i + 1}')}.jpg" alt="" loading="lazy"></figure>
+          <p><span class="update-num">{i + 1}</span>{escape(c)}</p>
+        </li>""" for i, c in enumerate(d["caps"]))
+    bars = "".join(f"""
+          <div class="ai-bar-row">
+            <span class="ai-bar-label">{escape(label)}</span>
+            <span class="ex-bar-track"><span class="ex-bar ex-bar-1" style="width:{w / max(x['weights']) * 100:.0f}%"></span></span>
+            <span class="ai-bar-pct">{w}%</span>
+          </div>""" for label, w in zip(d["bars"], x["weights"]))
+    pts = "".join(f"<li>{escape(p)}</li>" for p in d["points"])
+    return f"""
+<section class="section ai-score" id="ai-score">
+  <div class="wrap">
+    <h2 class="section-title">{escape(d['title'])}</h2>
+    <p class="ai-lead">{escape(d['lead'])}</p>
+    <ol class="update-steps ai-shots">{shots}
+    </ol>
+    <div class="ai-how">
+      <h3>{escape(d['how_title'])}</h3>
+      <figure class="ex-bars">{bars}
+        <figcaption>{escape(d['bar_caption'])}</figcaption>
+      </figure>
+      <ul class="check-list">{pts}</ul>
+    </div>
+  </div>
+</section>
+"""
+
+
 def _strong(text):
     """**太字** だけを <strong> にする"""
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escape(text))
@@ -1557,6 +1607,7 @@ def app_content(a, lang, r, langs=None):
 
 {needs_html(a, lang)}
 {updates_html(a, lang, r)}
+{ai_score_html(a, lang, r)}
 {guide_html(a, lang, r)}
 {faq_html(a, lang)}"""
 
@@ -2013,6 +2064,7 @@ if __name__ == "__main__":
     for a in APPS:
         a["_content_langs"] = load_content_langs(a)
         load_llmo(a)
+        load_ai_score(a)
     for lang in LANGS:
         build_index(lang)
         for a in APPS:

@@ -276,3 +276,20 @@ h1, h2, h3 { font-weight: 700; line-height: 1.4; margin: 0; }
 
 /* お知らせ（不具合のお詫びなど） */
 .app-notice { margin: 10px 0 0; padding: 10px 14px; border-left: 3px solid var(--shu); background: color-mix(in srgb, var(--shu) 8%, transparent); border-radius: 0 8px 8px 0; font-size: .92rem; line-height: 1.75; }
+
+/* AI pick score explainer */
+.ai-score { border-top: 1px solid var(--line); }
+.ai-lead { color: var(--ink-2); margin: 0 0 24px; max-width: 46em; }
+.ai-shots { margin-bottom: 32px; }
+.ai-shots .phone-sm { margin: 0 auto; }
+.ai-how h3 { font-size: 1.15rem; margin: 0 0 12px; }
+.ai-bar-row { display: grid; grid-template-columns: minmax(6em, 13em) minmax(80px, 1fr) 3em; gap: 10px; align-items: center; font-size: .9rem; }
+.ai-bar-label { font-weight: 700; }
+.ai-bar-pct { color: var(--ink-2); font-size: .85rem; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 859px) {
+  .ai-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .ai-shots .phone-sm { width: 100%; max-width: 220px; border-radius: 24px; padding: 6px; }
+  .ai-shots .phone-sm img { border-radius: 19px; }
+  .ai-shots .update-step p { font-size: .85rem; }
+}
+@media (max-width: 520px) { .ai-bar-row { grid-template-columns: 1fr 3em; } .ai-bar-row .ex-bar-track { grid-column: 1 / -1; grid-row: 2; } }
