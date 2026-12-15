@@ -1,0 +1,261 @@
+{
+  "_note": "「AIおすすめ度」の解説欄。画像は public/assets/screens/ai-score/<言語>-<1〜4>.jpg。ある言語の画像を別の言語で代用するときは \"img\": {\"en\": {\"1\": \"ja-1\"}} のように書く",
+  "weights": [
+    35,
+    25,
+    20,
+    20
+  ],
+  "ja": {
+    "title": "「AIおすすめ度」とは",
+    "lead": "似ている写真の中から「残すならこの1枚」を選びやすいように、写真ごとに0〜100の点数を付ける機能です。人が写っている写真では、目が開いていて、笑顔で、こちらを向いていて、顔がくっきり写っているほど高くなります。採点はiPhoneの中で行い、写真をサーバーへ送りません。",
+    "caps": [
+      "検索結果の一覧で、基準画像とよく似た写真に「AIおすすめ度」が付きます。「並べ替え」で点数の高い順にもできます。",
+      "比較ビューでも点数を確認できます。立って撮った写真と座って撮った写真のように構図が違っても、全員がいい表情なら、どちらも高い点数になります。",
+      "1人が横を向いていたり、うつむいていたりすると点数が下がります。2枚を並べれば、点数の差の理由をその場で目で確かめられます。",
+      "類似度が低めの写真には表示されません。採点するのは、基準画像とよく似た写真だけです。"
+    ],
+    "how_title": "点数の決め方",
+    "bars": [
+      "目が開いている",
+      "笑顔",
+      "こちらを向いている",
+      "顔がくっきり写っている"
+    ],
+    "bar_caption": "人が写っている写真での、人物の評価の内訳。これに写真全体の見栄えを合わせて点数にします（人物の評価65%、写真全体35%）。",
+    "points": [
+      "集合写真では、全員の平均と、いちばん表情がよくない人の両方を見ます。全員がいい顔の写真ほど高くなります",
+      "主役の誰かが両目を閉じていると、点数は55までになります",
+      "背景に小さく写っている人は採点に入れません",
+      "人が写っていない写真（風景・料理など）は、写真全体の見栄えで採点します",
+      "見ているのは表情と顔の向きだけで、誰が写っているかは見分けません",
+      "一度付けた点数は端末に保存し、写真を編集すると付け直します",
+      "点数はあくまで目安です。最後はご自身の目で選んでください"
+    ],
+    "feature": "写真ごとの「AIおすすめ度」（0〜100）で、目つぶりや横向きの少ない1枚を選びやすく"
+  },
+  "en": {
+    "title": "What is the “AI Pick Score”?",
+    "lead": "To help you choose the one shot worth keeping among similar photos, the app gives each photo a score from 0 to 100. In photos of people, the score is higher when eyes are open, people are smiling, facing the camera and their faces are sharp. Scoring happens on your iPhone, and your photos are never sent to a server.",
+    "caps": [
+      "In the results list, photos that closely match the reference image get an AI Pick Score. You can also sort by the score with Sort.",
+      "The comparison view shows the score too. Even with different compositions, such as standing and sitting, both get high scores when everyone looks good.",
+      "If someone looks away or down, the score drops. Put the two side by side and you can see the reason for the difference right away.",
+      "Photos with lower similarity don’t get a score. Only photos that closely match the reference image are scored."
+    ],
+    "how_title": "How the score is calculated",
+    "bars": [
+      "Eyes open",
+      "Smiling",
+      "Facing the camera",
+      "Sharp, clear face"
+    ],
+    "bar_caption": "Breakdown of the people part of the score for photos with people. It is combined with the overall look of the photo (people 65%, whole photo 35%).",
+    "points": [
+      "In group photos, both the average of everyone and the person with the weakest expression count, so photos where everyone looks good score highest",
+      "If a main subject has both eyes closed, the score is capped at 55",
+      "People who appear small in the background are not counted",
+      "Photos without people (landscapes, food and so on) are scored on the overall look of the photo",
+      "Only expressions and face direction are checked — the app does not identify who is in the photo",
+      "Scores are saved on your device and recalculated if you edit the photo",
+      "The score is only a guide. The final choice is yours"
+    ],
+    "feature": "An AI Pick Score (0–100) for each photo helps you find the shot without closed eyes or turned heads"
+  },
+  "es": {
+    "title": "¿Qué es la «Puntuación de IA»?",
+    "lead": "Para ayudarte a elegir la foto que merece la pena conservar entre varias parecidas, la app da a cada foto una puntuación de 0 a 100. En las fotos con personas, la puntuación sube cuando tienen los ojos abiertos, sonríen, miran a la cámara y la cara sale nítida. La puntuación se calcula en tu iPhone y tus fotos nunca se envían a un servidor.",
+    "caps": [
+      "En la lista de resultados, las fotos muy parecidas a la imagen de referencia muestran su Puntuación de IA. También puedes ordenarlas por puntuación con «Ordenar».",
+      "La vista de comparación también muestra la puntuación. Aunque el encuadre cambie (de pie o sentados), si todos salen bien, las dos fotos puntúan alto.",
+      "Si alguien mira hacia otro lado o hacia abajo, la puntuación baja. Al ponerlas una junto a otra, ves enseguida el motivo de la diferencia.",
+      "Las fotos con una similitud más baja no muestran puntuación. Solo se puntúan las fotos muy parecidas a la imagen de referencia."
+    ],
+    "how_title": "Cómo se calcula",
+    "bars": [
+      "Ojos abiertos",
+      "Sonrisa",
+      "Mirando a la cámara",
+      "Cara nítida"
+    ],
+    "bar_caption": "Reparto de la parte de las personas en fotos con personas. Se combina con el aspecto general de la foto (personas 65 %, foto completa 35 %).",
+    "points": [
+      "En fotos de grupo cuentan tanto la media de todos como la persona con peor expresión, así que puntúan más alto las fotos en las que todos salen bien",
+      "Si alguien principal tiene los dos ojos cerrados, la puntuación no pasa de 55",
+      "Las personas que aparecen pequeñas al fondo no cuentan",
+      "Las fotos sin personas (paisajes, comida, etc.) se puntúan por el aspecto general de la foto",
+      "Solo se tienen en cuenta la expresión y la dirección de la cara: la app no identifica quién aparece",
+      "Las puntuaciones se guardan en el dispositivo y se recalculan si editas la foto",
+      "La puntuación es solo orientativa. La decisión final es tuya"
+    ],
+    "feature": "La Puntuación de IA (0–100) de cada foto te ayuda a encontrar la toma sin ojos cerrados ni caras giradas"
+  },
+  "de": {
+    "title": "Was ist die „KI-Empfehlung“?",
+    "lead": "Damit Sie unter ähnlichen Fotos leichter das eine finden, das sich zu behalten lohnt, gibt die App jedem Foto eine Punktzahl von 0 bis 100. Bei Fotos mit Personen steigt sie, wenn die Augen offen sind, gelächelt wird, in die Kamera geschaut wird und das Gesicht scharf ist. Die Bewertung erfolgt auf Ihrem iPhone; Ihre Fotos werden nie an einen Server gesendet.",
+    "caps": [
+      "In der Ergebnisliste erhalten Fotos, die dem Referenzbild sehr ähnlich sind, eine KI-Empfehlung. Über „Sortieren“ können Sie auch nach der Punktzahl sortieren.",
+      "Auch die Vergleichsansicht zeigt die Punktzahl. Selbst bei unterschiedlichem Bildaufbau, etwa stehend und sitzend, erhalten beide Fotos hohe Werte, wenn alle gut aussehen.",
+      "Schaut jemand zur Seite oder nach unten, sinkt die Punktzahl. Nebeneinander sehen Sie sofort, woher der Unterschied kommt.",
+      "Fotos mit geringerer Ähnlichkeit erhalten keine Punktzahl. Bewertet werden nur Fotos, die dem Referenzbild sehr ähnlich sind."
+    ],
+    "how_title": "So entsteht die Punktzahl",
+    "bars": [
+      "Augen offen",
+      "Lächeln",
+      "Blick zur Kamera",
+      "Scharfes Gesicht"
+    ],
+    "bar_caption": "Aufteilung des Personenanteils bei Fotos mit Personen. Er wird mit dem Gesamteindruck des Fotos kombiniert (Personen 65 %, gesamtes Foto 35 %).",
+    "points": [
+      "Bei Gruppenfotos zählen der Durchschnitt aller und die Person mit dem schwächsten Ausdruck – am höchsten liegen Fotos, auf denen alle gut aussehen",
+      "Hat eine Hauptperson beide Augen geschlossen, liegt die Punktzahl höchstens bei 55",
+      "Personen, die klein im Hintergrund zu sehen sind, zählen nicht",
+      "Fotos ohne Personen (Landschaften, Essen usw.) werden nach dem Gesamteindruck bewertet",
+      "Geprüft werden nur Gesichtsausdruck und Blickrichtung – die App erkennt nicht, wer abgebildet ist",
+      "Die Punktzahlen werden auf dem Gerät gespeichert und nach dem Bearbeiten eines Fotos neu berechnet",
+      "Die Punktzahl ist nur ein Anhaltspunkt. Die Entscheidung treffen Sie"
+    ],
+    "feature": "Die KI-Empfehlung (0–100) für jedes Foto hilft, die Aufnahme ohne geschlossene Augen oder abgewandte Gesichter zu finden"
+  },
+  "fr": {
+    "title": "Qu’est-ce que le « Score de l’IA » ?",
+    "lead": "Pour vous aider à choisir la photo à garder parmi plusieurs photos similaires, l’app attribue à chacune un score de 0 à 100. Sur les photos de personnes, le score est plus élevé quand les yeux sont ouverts, que les personnes sourient, regardent l’objectif et que le visage est net. Le calcul se fait sur votre iPhone ; vos photos ne sont jamais envoyées à un serveur.",
+    "caps": [
+      "Dans la liste des résultats, les photos très proches de l’image de référence affichent leur Score de l’IA. Vous pouvez aussi trier par score avec « Trier ».",
+      "La vue de comparaison affiche aussi le score. Même avec un cadrage différent, debout ou assis, les deux photos obtiennent un score élevé si tout le monde est à son avantage.",
+      "Si quelqu’un détourne la tête ou baisse les yeux, le score baisse. En plaçant les deux photos côte à côte, vous voyez tout de suite d’où vient l’écart.",
+      "Les photos moins similaires n’ont pas de score. Seules les photos très proches de l’image de référence sont notées."
+    ],
+    "how_title": "Comment le score est calculé",
+    "bars": [
+      "Yeux ouverts",
+      "Sourire",
+      "Regard vers l’objectif",
+      "Visage net"
+    ],
+    "bar_caption": "Répartition de la partie « personnes » pour les photos de personnes. Elle est combinée à l’aspect général de la photo (personnes 65 %, photo entière 35 %).",
+    "points": [
+      "Sur une photo de groupe, la moyenne de tous et la personne à l’expression la moins réussie comptent : ce sont les photos où tout le monde est bien qui obtiennent le meilleur score",
+      "Si une personne principale a les deux yeux fermés, le score est plafonné à 55",
+      "Les personnes qui apparaissent petites à l’arrière-plan ne comptent pas",
+      "Les photos sans personnes (paysages, plats, etc.) sont notées sur l’aspect général de la photo",
+      "Seuls l’expression et l’orientation du visage sont analysées : l’app n’identifie pas qui figure sur la photo",
+      "Les scores sont enregistrés sur l’appareil et recalculés si vous modifiez la photo",
+      "Le score n’est qu’une indication. Le choix final vous appartient"
+    ],
+    "feature": "Le Score de l’IA (0–100) de chaque photo aide à trouver le cliché sans yeux fermés ni visage détourné"
+  },
+  "pt": {
+    "title": "O que é a “Pontuação da IA”?",
+    "lead": "Para ajudar você a escolher, entre fotos parecidas, aquela que vale a pena guardar, o app dá a cada foto uma pontuação de 0 a 100. Em fotos de pessoas, a pontuação sobe quando os olhos estão abertos, as pessoas sorriem, olham para a câmera e o rosto está nítido. O cálculo é feito no seu iPhone, e suas fotos nunca são enviadas a um servidor.",
+    "caps": [
+      "Na lista de resultados, as fotos muito parecidas com a imagem de referência mostram a Pontuação da IA. Também é possível ordenar pela pontuação em “Ordenar”.",
+      "A visualização de comparação também mostra a pontuação. Mesmo com enquadramentos diferentes, em pé ou sentados, as duas fotos recebem pontuação alta se todos estiverem bem.",
+      "Se alguém olha para o lado ou para baixo, a pontuação cai. Lado a lado, você vê na hora o motivo da diferença.",
+      "Fotos com similaridade mais baixa não recebem pontuação. Só são avaliadas as fotos muito parecidas com a imagem de referência."
+    ],
+    "how_title": "Como a pontuação é calculada",
+    "bars": [
+      "Olhos abertos",
+      "Sorriso",
+      "Olhando para a câmera",
+      "Rosto nítido"
+    ],
+    "bar_caption": "Divisão da parte das pessoas em fotos com pessoas. Ela é combinada com a aparência geral da foto (pessoas 65%, foto inteira 35%).",
+    "points": [
+      "Em fotos de grupo, contam a média de todos e a pessoa com a pior expressão, então pontuam mais as fotos em que todos saíram bem",
+      "Se uma pessoa principal estiver com os dois olhos fechados, a pontuação fica limitada a 55",
+      "Pessoas que aparecem pequenas ao fundo não são consideradas",
+      "Fotos sem pessoas (paisagens, comida etc.) são avaliadas pela aparência geral da foto",
+      "Só a expressão e a direção do rosto são analisadas — o app não identifica quem está na foto",
+      "As pontuações ficam salvas no aparelho e são recalculadas se você editar a foto",
+      "A pontuação é apenas uma referência. A escolha final é sua"
+    ],
+    "feature": "A Pontuação da IA (0–100) de cada foto ajuda a encontrar a foto sem olhos fechados nem rostos virados"
+  },
+  "ko": {
+    "title": "‘AI 추천 점수’란?",
+    "lead": "비슷한 사진 중에서 남길 한 장을 고르기 쉽도록, 사진마다 0~100점의 점수를 매기는 기능입니다. 사람이 찍힌 사진은 눈을 뜨고, 웃고 있고, 카메라를 보고 있으며, 얼굴이 선명할수록 점수가 높아집니다. 점수는 iPhone 안에서 계산하며 사진을 서버로 보내지 않습니다.",
+    "caps": [
+      "검색 결과 목록에서 기준 이미지와 많이 닮은 사진에 ‘AI 추천 점수’가 표시됩니다. ‘정렬’에서 점수가 높은 순으로 정렬할 수도 있습니다.",
+      "비교 화면에서도 점수를 볼 수 있습니다. 서서 찍은 사진과 앉아서 찍은 사진처럼 구도가 달라도, 모두 표정이 좋으면 두 장 다 높은 점수가 나옵니다.",
+      "한 명이 옆을 보거나 고개를 숙이고 있으면 점수가 내려갑니다. 두 장을 나란히 놓으면 점수 차이의 이유를 바로 눈으로 확인할 수 있습니다.",
+      "유사도가 낮은 사진에는 점수가 표시되지 않습니다. 기준 이미지와 많이 닮은 사진만 점수를 매깁니다."
+    ],
+    "how_title": "점수를 매기는 방법",
+    "bars": [
+      "눈을 뜨고 있음",
+      "웃는 얼굴",
+      "카메라를 보고 있음",
+      "얼굴이 선명함"
+    ],
+    "bar_caption": "사람이 찍힌 사진에서 인물 평가의 구성입니다. 여기에 사진 전체의 완성도를 더해 점수를 냅니다(인물 평가 65%, 사진 전체 35%).",
+    "points": [
+      "단체 사진은 전원의 평균과 표정이 가장 아쉬운 사람을 함께 봅니다. 모두 표정이 좋은 사진일수록 점수가 높습니다",
+      "주인공 중 누군가가 두 눈을 감고 있으면 점수는 최대 55점입니다",
+      "배경에 작게 찍힌 사람은 점수에 넣지 않습니다",
+      "사람이 없는 사진(풍경, 음식 등)은 사진 전체의 완성도로 점수를 매깁니다",
+      "표정과 얼굴 방향만 보며, 누가 찍혔는지는 구별하지 않습니다",
+      "한 번 매긴 점수는 기기에 저장되며, 사진을 편집하면 다시 매깁니다",
+      "점수는 어디까지나 참고용입니다. 마지막 선택은 직접 해 주세요"
+    ],
+    "feature": "사진마다 ‘AI 추천 점수’(0~100)가 있어 눈 감음이나 옆모습이 없는 한 장을 고르기 쉬움"
+  },
+  "zh-Hans": {
+    "title": "什么是“AI 推荐分”？",
+    "lead": "为了帮你从相似照片中挑出最值得保留的那一张，App 会给每张照片打 0～100 分。有人物的照片，眼睛睁开、面带笑容、看向镜头、脸部清晰时分数更高。评分在 iPhone 上完成，照片不会上传到服务器。",
+    "caps": [
+      "在搜索结果列表中，与基准照片非常相似的照片会显示“AI 推荐分”。也可以在“排序”中按分数从高到低排列。",
+      "对比视图中同样可以看到分数。即使构图不同，比如站着拍和坐着拍，只要每个人表情都好，两张都会得到高分。",
+      "有人侧过脸或低着头时，分数会降低。把两张并排比较，就能马上看出分数差别的原因。",
+      "相似度较低的照片不显示分数。只为与基准照片非常相似的照片评分。"
+    ],
+    "how_title": "分数怎么算",
+    "bars": [
+      "眼睛睁开",
+      "笑容",
+      "看向镜头",
+      "脸部清晰"
+    ],
+    "bar_caption": "有人物的照片中，人物评价的构成。再结合照片整体的观感得出分数（人物评价 65%，照片整体 35%）。",
+    "points": [
+      "合影会同时看所有人的平均表现和表情最差的那个人，所以每个人都拍得好的照片分数最高",
+      "主要人物中有人双眼闭合时，分数最高只有 55",
+      "背景里拍得很小的人不计入评分",
+      "没有人物的照片（风景、美食等）按照片整体的观感评分",
+      "只看表情和脸的朝向，不会识别拍到的是谁",
+      "评过的分数保存在设备上，编辑照片后会重新评分",
+      "分数仅供参考，最后请用自己的眼睛来选"
+    ],
+    "feature": "每张照片都有“AI 推荐分”（0～100），轻松挑出没有闭眼、没有侧脸的一张"
+  },
+  "zh-Hant": {
+    "title": "什麼是「AI 推薦分數」？",
+    "lead": "為了幫你從相似照片中挑出最值得保留的那一張，App 會為每張照片打 0～100 分。有人物的照片，眼睛睜開、面帶笑容、看向鏡頭、臉部清晰時分數更高。評分在 iPhone 上完成，照片不會上傳到伺服器。",
+    "caps": [
+      "在搜尋結果列表中，與基準照片非常相似的照片會顯示「AI 推薦分數」。也可以在「排序」中依分數由高到低排列。",
+      "對比畫面中同樣可以看到分數。即使構圖不同，例如站著拍和坐著拍，只要每個人表情都好，兩張都會得到高分。",
+      "有人側過臉或低著頭時，分數會降低。把兩張並排比較，就能馬上看出分數差異的原因。",
+      "相似度較低的照片不會顯示分數。只為與基準照片非常相似的照片評分。"
+    ],
+    "how_title": "分數怎麼算",
+    "bars": [
+      "眼睛睜開",
+      "笑容",
+      "看向鏡頭",
+      "臉部清晰"
+    ],
+    "bar_caption": "有人物的照片中，人物評價的構成。再結合照片整體的觀感得出分數（人物評價 65%，照片整體 35%）。",
+    "points": [
+      "合照會同時看所有人的平均表現和表情最差的那個人，所以每個人都拍得好的照片分數最高",
+      "主要人物中有人雙眼閉上時，分數最高只有 55",
+      "背景裡拍得很小的人不計入評分",
+      "沒有人物的照片（風景、美食等）依照片整體的觀感評分",
+      "只看表情和臉的朝向，不會辨識拍到的是誰",
+      "評過的分數會儲存在裝置上，編輯照片後會重新評分",
+      "分數僅供參考，最後請用自己的眼睛來選"
+    ],
+    "feature": "每張照片都有「AI 推薦分數」（0～100），輕鬆挑出沒有閉眼、沒有側臉的一張"
+  }
+}
