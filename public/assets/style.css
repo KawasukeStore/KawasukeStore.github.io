@@ -293,3 +293,11 @@ h1, h2, h3 { font-weight: 700; line-height: 1.4; margin: 0; }
   .ai-shots .update-step p { font-size: .85rem; }
 }
 @media (max-width: 520px) { .ai-bar-row { grid-template-columns: 1fr 3em; } .ai-bar-row .ex-bar-track { grid-column: 1 / -1; grid-row: 2; } }
+.ai-checks-title { font-size: 1rem; margin: 24px 0 10px; }
+.ai-checks { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.ai-checks li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px 10px 36px; position: relative; font-size: .92rem; }
+.ai-checks li::before { content: "−"; position: absolute; left: 14px; top: 9px; font-weight: 700; color: var(--shu); }
+.ai-checks-note { color: var(--ink-2); font-size: .9rem; margin: 0 0 20px; }
+.release-link { margin: 0; font-weight: 700; }
+.release-link a { color: var(--shu); }
+.updates + .updates { border-top: 0; padding-top: 0; }

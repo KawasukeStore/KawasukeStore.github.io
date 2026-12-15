@@ -1395,6 +1395,7 @@ def ai_score_html(a, lang, r):
             <span class="ai-bar-pct">{w}%</span>
           </div>""" for label, w in zip(d["bars"], x["weights"]))
     pts = "".join(f"<li>{escape(p)}</li>" for p in d["points"])
+    checks = "".join(f"<li>{escape(c)}</li>" for c in d["checks"])
     return f"""
 <section class="section ai-score" id="ai-score">
   <div class="wrap">
@@ -1407,8 +1408,36 @@ def ai_score_html(a, lang, r):
       <figure class="ex-bars">{bars}
         <figcaption>{escape(d['bar_caption'])}</figcaption>
       </figure>
+      <h3 class="ai-checks-title">{escape(d['checks_title'])}</h3>
+      <ul class="ai-checks">{checks}</ul>
+      <p class="ai-checks-note">{escape(d['checks_note'])}</p>
       <ul class="check-list">{pts}</ul>
     </div>
+  </div>
+</section>
+"""
+
+
+def release_html(a, lang):
+    """まだ「アップデート情報」に載せていない最新版（AIおすすめ度の json の release）の欄。"""
+    x = a.get("ai_score")
+    if not x or lang not in x or "release" not in x[lang]:
+        return ""
+    t, rel = T[lang], x[lang]["release"]
+    badge = a["updates"]["main"]["badge"][lang] if a.get("updates") else "New"
+    others = "".join(f"<li>{escape(o)}</li>" for o in rel["others"])
+    return f"""
+<section class="section updates" id="updates-{x['release_version'].replace('.', '-')}">
+  <div class="wrap">
+    <h2 class="section-title"><span>{t['updates']}</span>{t['updates_ver'].format(v=x['release_version'])}</h2>
+    <div class="update-main">
+      <p class="update-badges"><span class="update-badge">{escape(badge)}</span></p>
+      <h3>{escape(rel['title'])}</h3>
+      <p class="update-body">{escape(rel['body'])}</p>
+      <p class="release-link"><a href="#ai-score">→ {escape(rel['link'])}</a></p>
+    </div>
+    <h3 class="update-others-title">{t['updates_others']}</h3>
+    <ul class="check-list">{others}</ul>
   </div>
 </section>
 """
@@ -1606,6 +1635,7 @@ def app_content(a, lang, r, langs=None):
 </section>
 
 {needs_html(a, lang)}
+{release_html(a, lang)}
 {updates_html(a, lang, r)}
 {ai_score_html(a, lang, r)}
 {guide_html(a, lang, r)}
