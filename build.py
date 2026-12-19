@@ -1068,6 +1068,11 @@ def appstore_url(app, lang):
 
 # ---------------------------------------------------------------- layout
 
+# style.css を変えたら URL も変わるようにする（ブラウザや GitHub Pages に古い CSS が残って表示が崩れるのを防ぐ）
+import hashlib as _hashlib
+CSS_VER = _hashlib.md5((ROOT / "public" / "assets" / "style.css").read_bytes()).hexdigest()[:8]
+
+
 def page(lang, rel_path, title, body, *, description="", active="", absolute=False,
          content_lang=None, head_extra="", og_image="og-default.png"):
     """rel_path: 言語ルートからの相対パス（例 "apps/picdiff.html"）。
@@ -1125,7 +1130,7 @@ def page(lang, rel_path, title, body, *, description="", active="", absolute=Fal
 <link rel="alternate" hreflang="{other}" href="{other_href}">{head_extra}
 <link rel="icon" href="{r}favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
-<link rel="stylesheet" href="{r}assets/style.css">
+<link rel="stylesheet" href="{r}assets/style.css?v={CSS_VER}">
 <script>
 /* 初回訪問時だけ、ブラウザの言語に合わせて日本語/英語へ自動で振り分ける。
    どちらかを手動で選んだら、その選択を優先する。 */
