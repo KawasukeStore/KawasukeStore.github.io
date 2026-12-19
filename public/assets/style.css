@@ -301,3 +301,10 @@ h1, h2, h3 { font-weight: 700; line-height: 1.4; margin: 0; }
 .release-link { margin: 0; font-weight: 700; }
 .release-link a { color: var(--shu); }
 .updates + .updates { border-top: 0; padding-top: 0; }
+
+/* app screen recording */
+.app-video { border-top: 1px solid var(--line); }
+.app-video-inner { display: grid; gap: 28px; align-items: center; }
+.phone video { display: block; border-radius: 27px; width: 100%; height: auto; background: #0e1626; }
+.app-video-body { color: var(--ink-2); margin: 0; max-width: 34em; }
+@media (min-width: 860px) { .app-video-inner { grid-template-columns: 300px 1fr; gap: 56px; } }

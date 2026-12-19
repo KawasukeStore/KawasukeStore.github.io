@@ -295,26 +295,103 @@ APPS = [
         "id": "6790423733",
         "name": {"ja": "画像比較", "en": "Image Compare"},
         "full": {"ja": "画像比較 - 2枚の画像を徹底比較", "en": "Image Compare - Compare Two Images in Detail"},
-        "tagline": {"ja": "2枚の画像のズレと違いを、見える形に。",
-                    "en": "See exactly how two images are misaligned and how they differ."},
+        "tagline": {"ja": "ズレた2枚も自動で重ねて、違う部分だけを光らせる。2枚の画像の違いを、目と数値で確かめる。",
+                    "en": "Line up two images automatically, light up only what changed, and check the difference by eye and by the numbers."},
         "category": {"ja": "グラフィック/デザイン", "en": "Graphics & Design"},
         "os": {"ja": "iOS 18.0 以降", "en": "iOS 18.0 or later"},
         "features": {
             "ja": [
-                "ブレンド・A/B切替・位置合わせ・差分・スライダーの5つの比較モード",
-                "特徴点マッチングで回転・拡大縮小・傾きを補正し、手ぶれした写真も自動で位置合わせ",
+                "位置合わせ：手ぶれや画角のずれがある2枚も「自動」で重ねる。一致率で合い具合がひと目でわかる",
+                "ブレンド：2枚を半透明で重ね、スライダーでAとBの割合を変えて見比べる",
+                "A/B切替：2枚を交互に表示して、パッと変わる部分を見つける",
+                "差分：違う部分だけを明るく光らせる。感度スライダーで細かさを調整",
+                "スライダー：境界線を動かして見比べ、線上の明るさ（0〜255）を縦・横の波形グラフで表示",
+                "グラフの点をタップすると、A・Bの画素値・座標・拡大画像を表示",
                 "ピクセル単位の完全一致チェックと、Visionによるシーン類似度の判定",
-                "差の大きい部分をヒートマップで強調（感度調整あり）",
-                "スライダーモードでは縦横の輝度プロファイルをグラフで表示",
+                "ピンチで拡大、ドラッグで移動、ダブルタップで元の表示に戻る",
+                "比較画面を1枚の画像として保存・共有",
             ],
             "en": [
-                "Five comparison modes: blend, A/B toggle, alignment, difference and wipe",
-                "Feature-point matching corrects rotation, scale and perspective to align even shaky shots",
+                "Align: line up two shots with camera shake or a shifted angle with one tap of Auto. The match rate shows how well they overlap",
+                "Blend: overlay both images with transparency and change the A/B mix with a slider",
+                "A/B toggle: switch back and forth to spot what suddenly changes",
+                "Diff: only the areas that differ light up, with an adjustable sensitivity slider",
+                "Slider: move a boundary to compare, with brightness (0–255) along the line shown as horizontal and vertical waveform graphs",
+                "Tap a point on the graph to see the pixel values of A and B, the coordinates and a zoomed view",
                 "Pixel-exact match check and Vision-based scene similarity score",
-                "Difference heatmap highlights the areas that changed most (adjustable sensitivity)",
-                "Wipe mode shows horizontal and vertical luminance profile graphs",
+                "Pinch to zoom, drag to pan, double-tap to reset the view",
+                "Save or share the comparison screen as a single image",
             ],
         },
+        "video": {
+            "src": "screens/picdiff-demo.mp4",
+            "poster": "screens/picdiff-demo-poster.jpg",
+            "title": {"ja": "25秒でわかる、画像比較", "en": "Image Compare in 25 seconds"},
+            "body": {"ja": "手ぶれでずれた2枚を、位置合わせ → ブレンド → A/B切替 → 差分 → スライダーの順に比べている実際の画面です。",
+                     "en": "A real screen recording: two shots misaligned by camera shake, compared with Align → Blend → A/B → Diff → Slider."},
+        },
+        "guide": [
+            {
+                "img": "screens/picdiff-align.jpg",
+                "title": {"ja": "まず、2枚の位置を合わせる", "en": "First, line up the two images"},
+                "body": {
+                    "ja": "「位置合わせ」で「自動」を押すと、2枚の重なりを自動で調整します。手ぶれや画角のずれがあっても、先に合わせておけば、差分やスライダーで違いを正確に確かめられます。",
+                    "en": "In Align, tap Auto and the app adjusts how the two images overlap. Even with camera shake or a shifted angle, aligning first makes Diff and Slider results accurate.",
+                },
+                "points": {
+                    "ja": ["一致率で合い具合がわかる（例：94.1% → 98.0%）", "「変形なし」（移動・回転・拡大縮小）と「自由変形」から選べる", "矢印ボタンで手動の微調整もできる"],
+                    "en": ["The match rate shows how well they overlap (e.g. 94.1% → 98.0%)", "Choose “No distortion” (move, rotate, scale) or “Free transform”", "Fine-tune by hand with the arrow buttons"],
+                },
+            },
+            {
+                "img": "screens/picdiff-blend.jpg",
+                "title": {"ja": "半透明で重ねて見比べる", "en": "Overlay them with transparency"},
+                "body": {
+                    "ja": "「ブレンド」では、AとBの割合をスライダーで変えながら2枚を重ねます。ずれていると輪郭が二重に見えるので、位置合わせがうまくいったかの確認にも使えます。",
+                    "en": "Blend overlays the two images while you change the A/B mix with a slider. Misaligned images show doubled edges, so it also tells you whether alignment worked.",
+                },
+                "points": {
+                    "ja": ["スライダーを左右に動かすだけ", "無料回数を使わず、何度でも使える"],
+                    "en": ["Just drag the slider left and right", "Never spends a free use, so use it as often as you like"],
+                },
+            },
+            {
+                "img": "screens/picdiff-ab.jpg",
+                "title": {"ja": "交互に切り替えて、変化を見つける", "en": "Switch back and forth to spot changes"},
+                "body": {
+                    "ja": "「A/B切替」では、ボタンを押すたびにAとBが入れ替わります。同じ場所でパッと変わる部分は目に留まりやすく、間違い探しのように違いを見つけられます。",
+                    "en": "A/B toggle swaps A and B each time you tap. Anything that suddenly changes in the same spot catches your eye, just like spot-the-difference.",
+                },
+                "points": {
+                    "ja": ["画面の同じ位置で切り替わるので、わずかな変化も見逃しにくい", "無料回数を使わず、何度でも使える"],
+                    "en": ["Both images appear in exactly the same place, so small changes stand out", "Never spends a free use, so use it as often as you like"],
+                },
+            },
+            {
+                "img": "screens/picdiff-diff.jpg",
+                "title": {"ja": "違う部分だけを光らせる", "en": "Light up only what is different"},
+                "body": {
+                    "ja": "「差分」では、2枚で違う画素ほど明るく表示します。同じ部分は暗くなるので、写り込みや細かな修正箇所も見つけやすくなります。",
+                    "en": "Diff shows pixels brighter the more they differ between the two images. Matching areas go dark, so stray objects and small edits are easy to find.",
+                },
+                "points": {
+                    "ja": ["感度スライダーで、どのくらいの差から光らせるかを調整", "サイズや縦横比が違う画像は、2枚が重なる部分だけを比較", "同じピクセルサイズの画像なら、より正確に比べられる"],
+                    "en": ["Use the sensitivity slider to set how big a difference lights up", "When sizes or aspect ratios differ, only the overlapping area is compared", "Images with identical pixel dimensions give the most accurate result"],
+                },
+            },
+            {
+                "img": "screens/picdiff-slider.jpg",
+                "title": {"ja": "境界線と波形グラフで、数値まで確かめる", "en": "Check the numbers with the boundary and waveforms"},
+                "body": {
+                    "ja": "「スライダー」では、境界線を動かしてAとBを見比べながら、線の上の明るさを縦・横の波形グラフで表示します。2枚の波形が重なっていれば同じ、離れているところが違う部分です。",
+                    "en": "In Slider mode, move the boundary to compare A and B while the brightness along the line appears as horizontal and vertical waveform graphs. Where the two waveforms overlap the images match; where they separate, they differ.",
+                },
+                "points": {
+                    "ja": ["縦軸は明るさ（0〜255）、横軸は画像上の位置", "「差分」をオンにすると、2枚の差だけを波形で表示", "グラフの背景はライト・ダーク・設計図から選べる"],
+                    "en": ["Vertical axis: brightness (0–255); horizontal axis: position in the image", "Turn on Diff to show only the difference between the two as a waveform", "Choose a Light, Dark or Blueprint graph background"],
+                },
+            },
+        ],
         "pricing": {"ja": ["基本無料（広告あり）", "月額 ¥100 / 年額 ¥600", "買い切り（全機能）¥1,500", "機能別の買い切り ¥400〜¥800"],
                     "en": ["Free with ads", "¥100 / month, ¥600 / year", "Lifetime, all features: ¥1,500", "Single-feature unlocks: ¥400–¥800"]},
     },
@@ -1276,6 +1353,24 @@ def updates_html(a, lang, r):
 """
 
 
+def video_html(a, lang, r):
+    """アプリの画面収録（音なし・ループ）を、スマホの枠に入れて見せる欄。"""
+    v = a.get("video")
+    if not v:
+        return ""
+    return f"""
+<section class="section app-video" id="video">
+  <div class="wrap app-video-inner">
+    <figure class="phone"><video src="{r}assets/{v['src']}" poster="{r}assets/{v['poster']}" autoplay muted loop playsinline preload="metadata" aria-label="{escape(v['title'][lang])}"></video></figure>
+    <div>
+      <h2 class="section-title">{escape(v['title'][lang])}</h2>
+      <p class="app-video-body">{escape(v['body'][lang])}</p>
+    </div>
+  </div>
+</section>
+"""
+
+
 def guide_html(a, lang, r):
     steps = a.get("guide") or []
     if not steps:
@@ -1638,6 +1733,7 @@ def app_content(a, lang, r, langs=None):
 {release_html(a, lang)}
 {updates_html(a, lang, r)}
 {ai_score_html(a, lang, r)}
+{video_html(a, lang, r)}
 {guide_html(a, lang, r)}
 {faq_html(a, lang)}"""
 
