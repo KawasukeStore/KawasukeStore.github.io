@@ -398,28 +398,30 @@ APPS = [
     {
         "slug": "heifconvert",
         "id": "6449701174",
-        "name": {"ja": "JPEG/HEIF変換", "en": "JPEG/HEIF Converter"},
-        "full": {"ja": "JPEG/HEIF変換 - 画質確認 左右比較 変換前後比較", "en": "JPEG/HEIF Converter - Check Quality Before You Convert"},
-        "tagline": {"ja": "iPhoneのHEIC写真を、AIやWebで使いやすいJPEGへすばやく変換。",
-                    "en": "Quickly turn iPhone HEIC photos into JPEG, the format AI tools and websites accept most widely."},
-        "category": {"ja": "写真/ビデオ", "en": "Photo & Video"},
+        "name": {"ja": "かるフォト", "en": "PhotoSlim"},
+        "full": {"ja": "かるフォト - 写真をきれいに小さく", "en": "PhotoSlim - Beautifully Small"},
+        "tagline": {"ja": "写真をきれいなまま、軽くする。JPEGとHEIFを見くらべて、ちょうどいい画質で保存。",
+                    "en": "Make photos lighter while keeping them looking good: compare JPEG and HEIF and save at just the right quality."},
+        "category": {"ja": "ユーティリティ", "en": "Utilities"},
         "os": {"ja": "iOS 18.0 以降", "en": "iOS 18.0 or later"},
         "features": {
             "ja": [
-                "AIチャットやWebサービスに画像を渡すなら、いちばん広く対応しているJPEGが安心。iPhoneで撮ったHEIC写真を、選んですぐJPEGに変換",
-                "JPEG ⇄ HEIF の相互変換で、容量の節約や共有時の互換性に対応",
-                "変換前後を左右に並べたり切り替えたりして画質を確認",
-                "複数の画質で試し、容量と画質の関係をグラフで比較",
+                "写真ごとに「小さくする／そのまま」のおすすめと、減らせる容量の見込みを表示",
+                "JPEG ⇄ HEIF の相互変換で容量を節約。HEICをJPEGにすれば、AIチャットやWebサービスにもそのまま渡せる",
+                "変換前後を左右に並べたり切り替えたりして画質を確認。違いは色で表示し、拡大している場所は枠でわかる",
+                "複数の画質で試して、容量と画質の関係をグラフで比較。サイズは棒グラフでも見くらべられる",
                 "ファイルサイズ順の並べ替え、形式での絞り込み、スワイプで削除",
                 "変換後に元の写真を自動で削除する設定",
+                "ライト・ダークの表示に対応",
             ],
             "en": [
-                "JPEG is the safest format to hand an image to AI chats and web services — pick your iPhone HEIC photos and convert them to JPEG right away",
-                "Convert JPEG ⇄ HEIF to save storage or improve compatibility when sharing",
-                "Check quality with side-by-side or toggle before/after previews",
-                "Try several quality levels and compare size vs. quality on a graph",
+                "Each photo gets a shrink-or-keep suggestion with an estimate of how much space you can save",
+                "Convert JPEG ⇄ HEIF to save storage. Turn HEIC into JPEG to hand photos straight to AI chats and web services",
+                "Check quality with side-by-side or toggle before/after previews. Differences show in color, and a frame marks the zoomed area",
+                "Try several quality levels and compare size vs. quality on a graph, plus a bar chart of file sizes",
                 "Sort by file size, filter by format, and swipe to delete",
                 "Option to delete originals automatically after conversion",
+                "Light and dark appearance",
             ],
         },
         "explainer": {
@@ -468,8 +470,10 @@ APPS = [
                           "en": "For the same pixel count, a HEIF file is about half the size of a JPEG."}},
             ],
         },
-        "pricing": {"ja": ["基本無料（変換機能はすべて無料・画像一覧に広告あり）", "広告の非表示（買い切り）¥500"],
-                    "en": ["Free (every conversion feature is free; ads in the image list)", "Remove ads (one-time purchase): ¥500"]},
+        "pricing": {"ja": ["基本無料（1枚ずつの変換・比較・画質の確認は無料。一覧に広告あり）", "Pro 年間プラン ¥200 / 年", "Pro 買い切り ¥500",
+                           "Pro：一括変換・一括削除が無制限、2段階の並べ替え、追加の表示項目、広告なし"],
+                    "en": ["Free (converting one photo at a time, comparing and checking quality are free; ads in the list)", "Pro annual plan: ¥200 / year", "Pro lifetime: ¥500",
+                           "Pro: unlimited bulk convert and delete, two-key sorting, extra list info, no ads"]},
     },
     {
         "slug": "gengoseireki",
@@ -1979,11 +1983,11 @@ def build_eula():
   <li>氏神設定の変更に伴うデータの扱いは、アプリ内でご案内します。</li>
 </ol>
 
-<h3 id="app-photos">類似写真検索・JPEG/HEIF変換</h3>
+<h3 id="app-photos">類似写真検索・かるフォト</h3>
 <ol>
   <li>写真の削除は、iOSの「写真」アプリと同じ仕組みで行われます。削除した写真は「最近削除した項目」に移り、一定期間（通常30日）が過ぎると完全に削除されて元に戻せなくなります。</li>
   <li>類似度の判定は目安です。削除する写真は、実行前にご自身でご確認ください。</li>
-  <li>JPEG/HEIF変換で「変換後に元の写真を削除する」設定を有効にしている場合、変換が終わると元の写真は削除されます。変換後の写真は、画質や撮影情報（メタデータ）が元の写真と異なる場合があります。</li>
+  <li>かるフォトで「変換後に元の写真を削除する」設定を有効にしている場合、変換が終わると元の写真は削除されます。変換後の写真は、画質や撮影情報（メタデータ）が元の写真と異なる場合があります。</li>
 </ol>
 
 <h3 id="app-fishing">釣り師の単位変換</h3>
@@ -2086,11 +2090,11 @@ def build_eula():
   <li>How your data is handled when you change your guardian-shrine (ujigami) setting will be explained in the App.</li>
 </ol>
 
-<h3 id="app-photos">Similar Photo Search / JPEG/HEIF Converter</h3>
+<h3 id="app-photos">Similar Photo Search / PhotoSlim</h3>
 <ol>
   <li>Photos are deleted the same way as in the iOS Photos app: they move to Recently Deleted and are permanently removed after a period of time (usually 30 days), after which they cannot be recovered.</li>
   <li>Similarity scores are a guide only. Please check the photos yourself before deleting them.</li>
-  <li>If the JPEG/HEIF Converter setting to delete originals after conversion is on, the original photos are deleted once conversion finishes. Converted photos may differ from the originals in image quality and metadata.</li>
+  <li>If the PhotoSlim setting to delete originals after conversion is on, the original photos are deleted once conversion finishes. Converted photos may differ from the originals in image quality and metadata.</li>
 </ol>
 
 <h3 id="app-fishing">Angler's Unit Converter</h3>
