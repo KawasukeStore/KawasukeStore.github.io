@@ -1077,6 +1077,12 @@ import hashlib as _hashlib
 CSS_VER = _hashlib.md5((ROOT / "public" / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 
 
+def asset_ver(rel):
+    """Short hash of a file under public/assets, used to bust caches when it changes."""
+    p = ROOT / "public" / "assets" / rel
+    return _hashlib.md5(p.read_bytes()).hexdigest()[:8] if p.exists() else "0"
+
+
 def page(lang, rel_path, title, body, *, description="", active="", absolute=False,
          content_lang=None, head_extra="", og_image="og-default.png"):
     """rel_path: 言語ルートからの相対パス（例 "apps/picdiff.html"）。
@@ -1125,12 +1131,12 @@ def page(lang, rel_path, title, body, *, description="", active="", absolute=Fal
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{'ja_JP' if lang == 'ja' else 'en_US'}">
 <meta property="og:site_name" content="川助商店 kawasuke store">
-<meta property="og:image" content="{SITE}/assets/og/{og_image}">
+<meta property="og:image" content="{SITE}/assets/og/{og_image}?v={asset_ver('og/' + og_image)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{escape(full_title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}/assets/og/{og_image}">
+<meta name="twitter:image" content="{SITE}/assets/og/{og_image}?v={asset_ver('og/' + og_image)}">
 <link rel="alternate" hreflang="{other}" href="{other_href}">{head_extra}
 <link rel="icon" href="{r}favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
@@ -1238,7 +1244,7 @@ def build_index(lang):
         badge = "" if a["id"] else f'<span class="badge">{t["soon"]}</span>'
         cards.append(f"""
     <a class="app-card" href="apps/{a['slug']}.html">
-      <img class="app-icon" src="{r}assets/icons/{a['slug']}.png" alt="" width="88" height="88" loading="lazy">
+      <img class="app-icon" src="{r}assets/icons/{a['slug']}.png?v={asset_ver('icons/' + a['slug'] + '.png')}" alt="" width="88" height="88" loading="lazy">
       <div class="app-card-body">
         <div class="app-card-meta">{escape(a['category'][lang])}{badge}{rank_badge(a, lang)}</div>
         <h3>{escape(a['name'][lang])}</h3>
@@ -1704,7 +1710,7 @@ def app_content(a, lang, r, langs=None):
     return f"""
 <section class="app-hero">
   <div class="wrap app-hero-inner">
-    <img class="app-icon app-icon-lg" src="{r}assets/icons/{a['slug']}.png" alt="" width="128" height="128">
+    <img class="app-icon app-icon-lg" src="{r}assets/icons/{a['slug']}.png?v={asset_ver('icons/' + a['slug'] + '.png')}" alt="" width="128" height="128">
     <div>
       <p class="eyebrow">{escape(a['category'][lang])} {rank_badge(a, lang)}</p>
       <h1>{escape(a['full'][lang])}</h1>
