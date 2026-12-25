@@ -2201,6 +2201,15 @@ def build_seo():
     (OUT / "llms.txt").write_text("\n".join(L), encoding="utf-8")
 
 
+def build_campaign():
+    """セール告知設定 campaign.json（リポジトリ直下）を公開フォルダへコピーする。
+    アプリは https://kawasukestore.github.io/campaign.json を起動時に取得する。"""
+    src = ROOT / "campaign.json"
+    if src.exists():
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / "campaign.json").write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+
+
 if __name__ == "__main__":
     for a in APPS:
         a["_content_langs"] = load_content_langs(a)
@@ -2213,5 +2222,6 @@ if __name__ == "__main__":
         build_404(lang)
     build_privacy()
     build_eula()
+    build_campaign()
     build_seo()
     print("built:", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*.html")))
