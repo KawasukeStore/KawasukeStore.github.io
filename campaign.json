@@ -1,5 +1,42 @@
 {
+  "version": 1,
+  "comment": "セール告知の設定ファイル。アプリは起動時にこのファイルを取得し、未購入ユーザーにのみ通知を予約し、期間中はバナーを表示します。セールを止めるときは apps を空 {} にしてください。日時は端末のローカル時刻です。",
   "apps": {
+    "karuphoto": {
+      "appName": "かるフォト",
+      "banner": {
+        "en": "New Year Sale! Lifetime plan is now ¥500 (Jan 1-3).",
+        "ja": "ただいまキャンペーン中！買い切りプランが500円セール中です（1月3日まで）"
+      },
+      "notifications": [
+        {
+          "body": {
+            "en": "The lifetime plan is on sale for ¥500 (until Jan 3).",
+            "ja": "買い切りプランが500円セール中です（1月3日まで）"
+          },
+          "dateTimeLocal": "2027-01-01T14:00",
+          "id": "2027-newyear-start",
+          "title": {
+            "en": "New Year Sale!",
+            "ja": "新春セール中！"
+          }
+        },
+        {
+          "body": {
+            "en": "The lifetime plan sale ends today (¥500).",
+            "ja": "買い切りプランの500円セールは今日までです"
+          },
+          "dateTimeLocal": "2027-01-03T14:00",
+          "id": "2027-newyear-lastday",
+          "title": {
+            "en": "Last day of the sale!",
+            "ja": "セール最終日！"
+          }
+        }
+      ],
+      "saleEnd": "2027-01-03",
+      "saleStart": "2027-01-01"
+    },
     "findsimilarpics": {
       "appName": "類似写真検索",
       "banner": {
@@ -35,30 +72,40 @@
       "saleEnd": "2027-01-03",
       "saleStart": "2027-01-01"
     },
-    "karuphoto": {
-      "appName": "かるフォト",
+    "fishing": {
+      "appName": "釣り師の単位変換",
       "banner": {
-        "en": "Sale today only! Lifetime plan is now ¥500 (Feb 1 only).",
-        "ja": "ただいまセール中！買い切りプランが500円セール中です（2月1日限定）"
+        "en": "New Year Sale! Special offers available Jan 1-3.",
+        "ja": "ただいまキャンペーン中！新春セール実施中です（1月3日まで）"
       },
       "notifications": [
         {
           "body": {
-            "en": "The lifetime plan is on sale for ¥500 today only (Feb 1).",
-            "ja": "買い切りプランが500円セール中です（2月1日限定）"
+            "en": "The premium plan is on sale (until Jan 3).",
+            "ja": "プレミアムプランがセール中です（1月3日まで）"
           },
-          "dateTimeLocal": "2027-02-01T14:00",
-          "id": "2027-feb1-sale",
+          "dateTimeLocal": "2027-01-01T14:00",
+          "id": "2027-newyear-start",
           "title": {
-            "en": "Sale today only!",
-            "ja": "セール中！"
+            "en": "New Year Sale!",
+            "ja": "新春セール中！"
+          }
+        },
+        {
+          "body": {
+            "en": "The premium plan sale ends today.",
+            "ja": "プレミアムプランのセールは今日までです"
+          },
+          "dateTimeLocal": "2027-01-03T14:00",
+          "id": "2027-newyear-lastday",
+          "title": {
+            "en": "Last day of the sale!",
+            "ja": "セール最終日！"
           }
         }
       ],
-      "saleEnd": "2027-02-01",
-      "saleStart": "2027-02-01"
+      "saleEnd": "2027-01-03",
+      "saleStart": "2027-01-01"
     }
-  },
-  "comment": "セール告知の設定ファイル。アプリは起動時にこのファイルを取得し、未購入ユーザーにのみ通知を予約し、期間中はバナーを表示します。セールを止めるときは apps を空 {} にしてください。日時は端末のローカル時刻です。",
-  "version": 1
+  }
 }
