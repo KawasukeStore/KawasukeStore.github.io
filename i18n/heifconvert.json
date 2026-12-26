@@ -1,0 +1,502 @@
+{
+  "es": {
+    "label": "Español",
+    "full": "Comprime fotos en alta calidad",
+    "tagline": "Fotos que ocupan menos y se ven bien. Compáralas con el original, mira los cambios marcados en color y guarda después.",
+    "category": "Utilidades",
+    "os": "iOS 18.0 o posterior (la interfaz de la app solo está en inglés y japonés)",
+    "features": [
+      "Compara el original y la vista previa comprimida lado a lado. Al ampliar una imagen, la otra muestra el mismo punto",
+      "Un mapa de colores señala las diferencias visibles. Toca una zona para ampliarla y alterna entre las dos versiones sin perder ese detalle",
+      "Prueba los nueve niveles de calidad a la vez. Una gráfica muestra el tamaño del archivo y un indicador de calidad (PSNR); toca un punto para ver el resultado",
+      "Cada foto recibe una recomendación de reducir o dejar como está, con una estimación del espacio que puedes ahorrar",
+      "Ordena por tamaño o por ahorro estimado. Selecciona fotos del mismo formato y conviértelas por lotes dando prioridad a la calidad o al tamaño",
+      "Convierte HEIC a JPEG si un formulario no admite HEIC, o JPEG a HEIF para ahorrar espacio. También puedes volver a comprimir JPEG o HEIF sin cambiar de formato",
+      "Abre fotos en la app directamente desde el botón Compartir de la app Fotos",
+      "Los datos de la cámara, los ajustes de captura y la ubicación se conservan al convertir. También puedes consultar los metadatos del original antes de convertir",
+      "Por defecto se guarda una copia y el original se conserva. También puedes activar la opción de eliminar los originales tras la conversión"
+    ],
+    "pricing": [
+      "Gratis (comparar, medir y convertir fotos de una en una; conversión o eliminación por lotes de hasta 5 fotos a la vez; con anuncios)",
+      "Plan anual Pro: ¥200 / año",
+      "Pro de por vida: ¥500",
+      "Pro: sin límite en los lotes, orden por dos criterios, más datos en la lista de fotos y sin anuncios"
+    ],
+    "explainer": {
+      "title": "JPEG frente a HEIF (HEIC)",
+      "lead": "Las fotos del iPhone suelen guardarse en HEIF (con la extensión .heic). La ventaja de HEIF es su tamaño reducido; la de JPEG, que se abre casi en cualquier sitio.",
+      "bar_notes": [
+        "Más grande",
+        "Aprox. la mitad"
+      ],
+      "bar_caption": "Tamaño de archivo orientativo de una misma foto con una calidad similar (varía según la foto)",
+      "head": [
+        "",
+        "JPEG",
+        "HEIF (HEIC)"
+      ],
+      "rows": [
+        [
+          "Extensión",
+          ".jpg / .jpeg",
+          ".heic / .heif"
+        ],
+        [
+          "Tamaño de archivo",
+          "Más grande",
+          "Aprox. la mitad (con una calidad similar)"
+        ],
+        [
+          "Compatibilidad",
+          "◎ Casi todos los dispositivos, apps y servicios web",
+          "△ Sin problemas en iPhone y Mac (iOS 11 / macOS High Sierra o posterior); puede no abrirse en dispositivos antiguos o en algunas apps y servicios web"
+        ],
+        [
+          "Nombre del ajuste en el iPhone",
+          "Más compatible",
+          "Alta eficiencia (predeterminado)"
+        ],
+        [
+          "Ideal para",
+          "Enviar a otras personas, subir a IA o a la web, imprimir",
+          "Guardar en el iPhone y ahorrar espacio"
+        ]
+      ],
+      "tip": "Con esta app, convierte HEIC a JPEG antes de enviar fotos o pasarlas a IA y servicios web, y JPEG a HEIF para guardarlas, después de comparar calidad y tamaño. El formato de la cámara del iPhone se elige en Ajustes > Cámara > Formatos.",
+      "sources": [
+        {
+          "title": "Soporte de Apple: Usar contenido HEIF o HEVC en dispositivos Apple",
+          "url": "https://support.apple.com/es-es/116944",
+          "note": "HEIF comprime de forma más eficiente que JPEG y ahorra espacio con una calidad similar; al compartir o transferir, las fotos pueden convertirse a JPEG si el otro dispositivo no admite HEIF."
+        },
+        {
+          "title": "PHILE WEB: ¿HEIF o JPEG para las fotos del iPhone? (2020, en japonés)",
+          "note": "Con el mismo número de píxeles, un archivo HEIF ocupa aproximadamente la mitad que un JPEG."
+        }
+      ]
+    },
+    "T": {
+      "features": "Funciones principales",
+      "pricing": "Precio",
+      "env": "Requisitos",
+      "legal": "Condiciones y soporte",
+      "price_note": "Precios de la App Store de Japón; consulta el precio actual en la App Store. Las suscripciones se renuevan automáticamente. Puedes cancelarlas en Ajustes > Cuenta de Apple > Suscripciones.",
+      "guide": "La app paso a paso",
+      "updates": "Novedades",
+      "updates_ver": "Novedades de la versión {v}",
+      "updates_others": "Otras mejoras",
+      "appstore": "Ver en la App Store",
+      "rank": "Top {n}",
+      "soon": "Próximamente",
+      "back": "← Volver a las apps",
+      "f_privacy": "Política de privacidad (inglés)",
+      "f_eula": "Condiciones de uso (inglés)",
+      "nav_contact": "Contacto"
+    },
+    "whatsnew": [
+      "Hemos corregido un error que podía causar la pérdida de datos de la cámara, los ajustes de captura o la ubicación al convertir una foto.",
+      "Ahora puedes consultar los metadatos de la foto original antes de convertirla.",
+      "Ahora puedes abrir la app desde la app Fotos."
+    ]
+  },
+  "de": {
+    "label": "Deutsch",
+    "full": "Fotokompressor – Hohe Qualität",
+    "tagline": "Kleinere Dateien, schöne Fotos. Vergleiche mit dem Original, sieh Unterschiede farbig markiert und speichere erst dann.",
+    "category": "Dienstprogramme",
+    "os": "iOS 18.0 oder neuer (die App selbst ist nur auf Englisch und Japanisch verfügbar)",
+    "features": [
+      "Original und komprimierte Vorschau nebeneinander vergleichen. Vergrößerst du eine Stelle, zeigt das andere Bild dieselbe Stelle",
+      "Sichtbare Unterschiede sind farbig markiert. Tippe auf eine Markierung, um sie zu vergrößern, und wechsle direkt zwischen beiden Bildern",
+      "Die App testet alle neun Qualitätsstufen und zeigt Dateigröße und Bildqualität (PSNR) im Diagramm. Tippe auf einen Punkt, um die Vorschau zu öffnen",
+      "Für jedes Foto ein Vorschlag „verkleinern“ oder „so lassen“ – mit einer Schätzung, wie viel Speicher du sparst",
+      "Nach Dateigröße oder geschätztem Einsparpotenzial sortieren. Mehrere Fotos im selben Format auswählen und mit Vorrang für Qualität oder kleine Dateien umwandeln",
+      "HEIC in JPEG umwandeln, wenn eine Website kein HEIC annimmt, oder JPEG in HEIF, um Speicher zu sparen. JPEG und HEIF lassen sich auch im selben Format neu komprimieren",
+      "Fotos direkt über die Teilen-Taste der Fotos-App in der App öffnen",
+      "Kameramodell, Aufnahmeeinstellungen und Standort bleiben bei der Umwandlung erhalten. Die Metadaten des Originals kannst du vorher ansehen",
+      "Standardmäßig bleibt das Original erhalten und eine Kopie wird gespeichert. Auf Wunsch werden Originale nach der Umwandlung gelöscht"
+    ],
+    "pricing": [
+      "Kostenlos (Vergleich, Qualitätsmessung und Umwandlung einzelner Fotos; bis zu 5 Fotos pro Vorgang umwandeln oder löschen; mit Werbung)",
+      "Pro-Jahresabo: ¥200 / Jahr",
+      "Pro dauerhaft: ¥500",
+      "Pro: keine Begrenzung pro Vorgang, Sortieren nach zwei Kriterien, weitere Fotodetails in der Liste, keine Werbung"
+    ],
+    "explainer": {
+      "title": "JPEG und HEIF (HEIC) im Vergleich",
+      "lead": "iPhone-Fotos werden meist als HEIF gespeichert (Dateiendung .heic). HEIF punktet mit kleinen Dateien, JPEG damit, dass es sich fast überall öffnen lässt.",
+      "bar_notes": [
+        "Größer",
+        "Etwa die Hälfte"
+      ],
+      "bar_caption": "Typische Dateigröße desselben Fotos bei ähnlicher Qualität (je nach Foto unterschiedlich)",
+      "head": [
+        "",
+        "JPEG",
+        "HEIF (HEIC)"
+      ],
+      "rows": [
+        [
+          "Dateiendung",
+          ".jpg / .jpeg",
+          ".heic / .heif"
+        ],
+        [
+          "Dateigröße",
+          "Größer",
+          "Etwa die Hälfte (bei ähnlicher Qualität)"
+        ],
+        [
+          "Kompatibilität",
+          "◎ Fast alle Geräte, Apps und Webdienste",
+          "△ Auf iPhone und Mac (ab iOS 11 / macOS High Sierra) problemlos; auf älteren Geräten und in manchen Apps und Webdiensten evtl. nicht zu öffnen"
+        ],
+        [
+          "Name der iPhone-Einstellung",
+          "Maximale Kompatibilität",
+          "High Efficiency (Standard)"
+        ],
+        [
+          "Geeignet für",
+          "Verschicken, Hochladen zu KI oder ins Web, Drucken",
+          "Speichern auf dem iPhone, Speicherplatz sparen"
+        ]
+      ],
+      "tip": "Mit dieser App wandelst du HEIC in JPEG um, bevor du Fotos verschickst oder an KI und Webdienste gibst, und JPEG in HEIF zum Aufbewahren – nachdem du Qualität und Größe verglichen hast. Das Format der iPhone-Kamera wählst du unter Einstellungen > Kamera > Formate.",
+      "sources": [
+        {
+          "title": "Apple Support: HEIF- oder HEVC-Medien auf Apple-Geräten verwenden",
+          "url": "https://support.apple.com/de-de/116944",
+          "note": "HEIF komprimiert effizienter als JPEG und spart bei ähnlicher Qualität Speicher; beim Teilen oder Übertragen werden Fotos ggf. in JPEG umgewandelt, wenn das andere Gerät HEIF nicht unterstützt."
+        },
+        {
+          "title": "PHILE WEB: HEIF oder JPEG für iPhone-Fotos? (2020, Japanisch)",
+          "note": "Bei gleicher Pixelzahl ist eine HEIF-Datei etwa halb so groß wie eine JPEG-Datei."
+        }
+      ]
+    },
+    "T": {
+      "features": "Hauptfunktionen",
+      "pricing": "Preise",
+      "env": "Voraussetzungen",
+      "legal": "Bedingungen & Support",
+      "price_note": "Preise des japanischen App Store; aktuelle Preise findest du im App Store. Abos verlängern sich automatisch. Kündigen kannst du unter Einstellungen > Apple Account > Abonnements.",
+      "guide": "Die App im Detail",
+      "updates": "Neuigkeiten",
+      "updates_ver": "Neu in Version {v}",
+      "updates_others": "Weitere Verbesserungen",
+      "appstore": "Im App Store ansehen",
+      "rank": "Top {n}",
+      "soon": "Demnächst",
+      "back": "← Zurück zu den Apps",
+      "f_privacy": "Datenschutzrichtlinie (Englisch)",
+      "f_eula": "Nutzungsbedingungen (Englisch)",
+      "nav_contact": "Kontakt"
+    },
+    "whatsnew": [
+      "Ein Fehler wurde behoben, durch den bei der Umwandlung Kameramodell, Aufnahmeeinstellungen oder Standortdaten verloren gehen konnten.",
+      "Du kannst die Metadaten des Originals jetzt vor der Umwandlung ansehen.",
+      "Die App lässt sich jetzt aus der Fotos-App öffnen."
+    ]
+  },
+  "pt": {
+    "label": "Português",
+    "full": "Comprimir fotos com qualidade",
+    "tagline": "Fotos mais leves com ótima qualidade de imagem. Compare com o original, veja em cores o que mudou e só depois guarde.",
+    "category": "Utilidades",
+    "os": "iOS 18.0 ou posterior (a interface da app está disponível apenas em inglês e japonês)",
+    "features": [
+      "Compare a foto original e a pré-visualização comprimida lado a lado. Ao ampliar uma, a outra acompanha o mesmo ponto",
+      "Um mapa destaca em cores as diferenças visíveis. Toque numa zona para a ampliar e alterne entre as duas versões sem sair do mesmo ponto",
+      "A app testa os nove níveis de qualidade e mostra num gráfico o tamanho do ficheiro e um indicador de qualidade (PSNR); toque num ponto para ver o resultado",
+      "Cada foto recebe uma sugestão de reduzir ou manter, com uma estimativa do espaço que pode poupar",
+      "Ordene por tamanho do ficheiro ou pela poupança estimada. Selecione fotos do mesmo formato e converta-as em lote, dando prioridade à qualidade ou ao tamanho",
+      "Converta HEIC em JPEG quando um site não aceita HEIC, ou JPEG em HEIF para poupar espaço. Também pode comprimir JPEG ou HEIF de novo sem mudar de formato",
+      "Abra fotos na app diretamente a partir do botão Partilhar da app Fotos",
+      "Os dados da câmara, os ajustes de captura e a localização mantêm-se ao converter. Também pode consultar os metadados do original antes de converter",
+      "Por predefinição, o original mantém-se e é guardada uma cópia. Também pode optar por apagar os originais após a conversão"
+    ],
+    "pricing": [
+      "Grátis (comparar, medir e converter uma foto de cada vez; converter ou apagar em lote até 5 fotos de cada vez; com anúncios)",
+      "Plano anual Pro: ¥200 / ano",
+      "Pro vitalício: ¥500",
+      "Pro: sem limite nos lotes, ordenação por dois critérios, mais dados na lista de fotos e sem anúncios"
+    ],
+    "explainer": {
+      "title": "JPEG e HEIF (HEIC): as diferenças",
+      "lead": "As fotos do iPhone costumam ser guardadas em HEIF (com a extensão .heic). A vantagem do HEIF é o tamanho reduzido; a do JPEG é abrir praticamente em qualquer lado.",
+      "bar_notes": [
+        "Maior",
+        "Cerca de metade"
+      ],
+      "bar_caption": "Tamanho de ficheiro típico da mesma foto com qualidade semelhante (varia consoante a foto)",
+      "head": [
+        "",
+        "JPEG",
+        "HEIF (HEIC)"
+      ],
+      "rows": [
+        [
+          "Extensão",
+          ".jpg / .jpeg",
+          ".heic / .heif"
+        ],
+        [
+          "Tamanho do ficheiro",
+          "Maior",
+          "Cerca de metade (com qualidade semelhante)"
+        ],
+        [
+          "Compatibilidade",
+          "◎ Quase todos os dispositivos, apps e serviços web",
+          "△ Sem problemas no iPhone e no Mac (iOS 11 / macOS High Sierra ou posterior); pode não abrir em dispositivos antigos ou em algumas apps e serviços web"
+        ],
+        [
+          "Nome da definição no iPhone",
+          "Mais compatível",
+          "Alta eficiência (predefinição)"
+        ],
+        [
+          "Indicado para",
+          "Enviar a outras pessoas, carregar para IA ou web, imprimir",
+          "Guardar no iPhone e poupar espaço"
+        ]
+      ],
+      "tip": "Com esta app, converta HEIC em JPEG antes de enviar fotos ou de as passar a IA e serviços web, e JPEG em HEIF para as guardar, depois de comparar qualidade e tamanho. O formato da câmara do iPhone escolhe-se em Definições > Câmara > Formatos.",
+      "sources": [
+        {
+          "title": "Suporte Apple: Utilizar conteúdo HEIF ou HEVC em dispositivos Apple",
+          "url": "https://support.apple.com/pt-pt/116944",
+          "note": "O HEIF comprime de forma mais eficiente do que o JPEG e poupa espaço com qualidade semelhante; ao partilhar ou transferir, as fotos podem ser convertidas em JPEG se o outro dispositivo não suportar HEIF."
+        },
+        {
+          "title": "PHILE WEB: HEIF ou JPEG para as fotos do iPhone? (2020, em japonês)",
+          "note": "Com o mesmo número de píxeis, um ficheiro HEIF tem cerca de metade do tamanho de um JPEG."
+        }
+      ]
+    },
+    "T": {
+      "features": "Funcionalidades principais",
+      "pricing": "Preço",
+      "env": "Requisitos",
+      "legal": "Termos e suporte",
+      "price_note": "Preços da App Store do Japão; consulte o preço atual na App Store. As assinaturas renovam-se automaticamente. Pode cancelá-las em Definições > Conta Apple > Assinaturas.",
+      "guide": "A app passo a passo",
+      "updates": "Novidades",
+      "updates_ver": "Novidades da versão {v}",
+      "updates_others": "Outras melhorias",
+      "appstore": "Ver na App Store",
+      "rank": "Top {n}",
+      "soon": "Em breve",
+      "back": "← Voltar às apps",
+      "f_privacy": "Política de privacidade (inglês)",
+      "f_eula": "Termos de utilização (inglês)",
+      "nav_contact": "Contacto"
+    },
+    "whatsnew": [
+      "Corrigimos uma falha que podia causar a perda de dados da câmara, dos ajustes de captura ou da localização ao converter fotos.",
+      "Agora pode consultar os metadados da foto original antes da conversão.",
+      "Agora pode abrir a app a partir da app Fotos."
+    ]
+  },
+  "ko": {
+    "label": "한국어",
+    "full": "사진 압축 - 고화질로 용량 줄이기",
+    "tagline": "용량을 줄여도 색감과 질감은 그대로. 원본과 나란히 비교하고, 달라진 부분을 색으로 확인한 뒤 저장하세요.",
+    "category": "유틸리티",
+    "os": "iOS 18.0 이상 (앱 화면은 영어와 일본어로만 제공됩니다)",
+    "features": [
+      "원본과 압축한 미리보기를 나란히 비교. 한쪽을 확대하면 다른 쪽도 같은 위치를 표시",
+      "차이가 눈에 띄는 부분은 색으로 표시. 표시된 곳을 누르면 확대되고, 같은 위치에서 원본과 압축한 사진을 번갈아 볼 수 있음",
+      "화질을 9단계로 바꿔 가며 자동으로 압축하고, 파일 크기와 화질 지표(PSNR)를 그래프로 비교. 점을 누르면 결과를 미리 볼 수 있음",
+      "사진마다 '줄이기 / 그대로 두기' 추천과 줄일 수 있는 용량의 예상치를 표시",
+      "파일 크기나 예상 절감률로 정렬. 형식이 같은 사진을 여러 장 골라 화질 우선 또는 용량 우선으로 한꺼번에 변환",
+      "웹사이트가 HEIC를 받지 않으면 JPEG로, 용량을 줄이고 싶으면 JPEG를 HEIF로 변환. JPEG나 HEIF 형식 그대로 다시 압축할 수도 있음",
+      "'사진' 앱의 공유 버튼에서 바로 이 앱으로 사진을 열 수 있음",
+      "변환해도 카메라 기종, 촬영 설정, 위치 정보 등 촬영 정보가 유지됨. 변환 전에 원본 사진의 촬영 정보도 확인 가능",
+      "기본 설정에서는 원본을 남기고 사본을 저장. 변환 후 원본을 삭제하도록 설정할 수도 있음"
+    ],
+    "pricing": [
+      "기본 무료 (한 장씩 비교·화질 측정·변환은 무료, 일괄 변환·삭제는 한 번에 5장까지, 광고 표시)",
+      "Pro 연간 플랜: ¥200 / 년",
+      "Pro 영구 구매: ¥500",
+      "Pro: 일괄 처리 장수 제한 없음, 두 가지 기준으로 정렬, 목록에 더 많은 사진 정보 표시, 광고 없음"
+    ],
+    "explainer": {
+      "title": "JPEG와 HEIF(HEIC)의 차이",
+      "lead": "iPhone 사진은 대부분 HEIF(확장자 .heic)로 저장됩니다. HEIF는 용량이 작은 것이, JPEG는 어디서나 열 수 있는 것이 장점입니다.",
+      "bar_notes": [
+        "큰 편",
+        "약 절반"
+      ],
+      "bar_caption": "같은 사진을 비슷한 화질로 저장했을 때의 파일 크기 기준 (사진에 따라 다름)",
+      "head": [
+        "",
+        "JPEG",
+        "HEIF(HEIC)"
+      ],
+      "rows": [
+        [
+          "확장자",
+          ".jpg / .jpeg",
+          ".heic / .heif"
+        ],
+        [
+          "파일 크기",
+          "큰 편",
+          "약 절반 (비슷한 화질 기준)"
+        ],
+        [
+          "호환성 (열 수 있는 환경)",
+          "◎ 거의 모든 기기·앱·웹 서비스",
+          "△ iPhone·Mac (iOS 11 / macOS High Sierra 이상)에서는 문제없음. 오래된 기기나 일부 앱·웹 서비스에서는 열리지 않을 수 있음"
+        ],
+        [
+          "iPhone 설정 이름",
+          "높은 호환성",
+          "고효율성 (기본값)"
+        ],
+        [
+          "알맞은 용도",
+          "다른 사람에게 보내기, AI·웹에 업로드, 인쇄",
+          "iPhone에 보관, 용량 절약"
+        ]
+      ],
+      "tip": "이 앱으로 보내기 전이나 AI·웹에 올리기 전에는 HEIC를 JPEG로, 보관용으로는 JPEG를 HEIF로. 변환 전에 화질과 용량을 비교한 뒤 정할 수 있습니다. iPhone 카메라의 저장 형식은 [설정] > [카메라] > [포맷]에서 고를 수 있습니다.",
+      "sources": [
+        {
+          "title": "Apple 지원: Apple 기기에서 HEIF 또는 HEVC 미디어 사용하기",
+          "url": "https://support.apple.com/ko-kr/116944",
+          "note": "HEIF는 JPEG보다 압축 효율이 높아 비슷한 화질로 용량을 절약할 수 있다. 공유하거나 전송할 때 상대 기기가 HEIF를 지원하지 않으면 JPEG로 변환될 수 있다."
+        },
+        {
+          "title": "PHILE WEB: iPhone 사진은 HEIF와 JPEG 중 무엇을 골라야 할까? (2020년, 일본어)",
+          "note": "같은 화소 수라면 HEIF 파일의 크기는 JPEG의 약 절반이다."
+        }
+      ]
+    },
+    "T": {
+      "features": "주요 기능",
+      "pricing": "요금",
+      "env": "지원 환경",
+      "legal": "약관 및 지원",
+      "price_note": "가격은 일본 App Store 기준입니다. 최신 가격은 App Store에서 확인해 주세요. 구독은 자동 갱신되며, iPhone의 [설정] > [Apple 계정] > [구독]에서 해지할 수 있습니다.",
+      "guide": "화면 안내",
+      "updates": "업데이트 정보",
+      "updates_ver": "버전 {v}의 새로운 점",
+      "updates_others": "그 밖의 개선",
+      "appstore": "App Store에서 보기",
+      "rank": "인기 {n}위",
+      "soon": "출시 예정",
+      "back": "← 앱 목록으로",
+      "f_privacy": "개인정보 처리방침(영어)",
+      "f_eula": "이용약관(영어)",
+      "nav_contact": "문의"
+    },
+    "whatsnew": [
+      "사진을 변환할 때 카메라 기종, 촬영 설정, 위치 정보 등이 누락될 수 있는 문제를 수정했습니다.",
+      "이제 변환하기 전에 원본 사진의 촬영 정보를 확인할 수 있습니다.",
+      "이제 '사진' 앱에서 이 앱을 열 수 있습니다."
+    ]
+  },
+  "zh-Hans": {
+    "label": "简体中文",
+    "full": "图片压缩工具 - 高画质，小体积",
+    "tagline": "照片变小，色彩和质感依旧。与原图并排对比，看清用颜色标出的变化，再决定保存。",
+    "category": "工具",
+    "os": "iOS 18.0 或更高版本（App 界面仅支持英语和日语）",
+    "features": [
+      "并排对比原图和压缩后的预览图。放大其中一张，另一张也会同步显示同一位置",
+      "差异图用颜色标出肉眼可见的变化。轻点标记区域即可放大，并可在同一位置来回切换压缩前后",
+      "自动尝试 9 档画质，在图表中对比文件大小和画质指标（PSNR）。轻点任意数据点即可预览对应效果",
+      "为每张照片给出“压缩 / 保持原样”的建议，并显示预计可节省的空间",
+      "按文件大小或预计压缩率排序。选中多张格式相同的照片，选择优先画质或优先缩小文件后批量转换",
+      "网页不接受 HEIC 时转成 JPEG；想缩小文件时把 JPEG 转成 HEIF；也可以保留 JPEG 或 HEIF 格式直接重新压缩",
+      "可从“照片” App 的分享按钮直接用本 App 打开照片",
+      "转换后仍保留相机型号、拍摄参数和位置等拍摄信息。转换前也可以查看原图的拍摄信息",
+      "默认保留原图，另存一份副本。也可以设置为转换后删除原图"
+    ],
+    "pricing": [
+      "基础功能免费（逐张对比、测量和转换均免费；批量转换或删除每次最多 5 张；有广告）",
+      "Pro 年度方案：¥200 / 年",
+      "Pro 永久买断：¥500",
+      "Pro：批量处理不限张数、按两个条件排序、显示更多照片信息、无广告"
+    ],
+    "explainer": {
+      "title": "JPEG 与 HEIF（HEIC）的区别",
+      "lead": "iPhone 的照片大多以 HEIF（扩展名 .heic）保存。HEIF 的优点是体积小，JPEG 的优点是几乎在哪里都能打开。",
+      "bar_notes": [
+        "较大",
+        "约一半"
+      ],
+      "bar_caption": "同一张照片以相近画质保存时的文件大小参考（因照片而异）",
+      "head": [
+        "",
+        "JPEG",
+        "HEIF（HEIC）"
+      ],
+      "rows": [
+        [
+          "扩展名",
+          ".jpg / .jpeg",
+          ".heic / .heif"
+        ],
+        [
+          "文件大小",
+          "较大",
+          "约一半（画质相近时）"
+        ],
+        [
+          "兼容性（可打开的环境）",
+          "◎ 几乎所有设备、App 和网页服务",
+          "△ 在 iPhone 和 Mac（iOS 11 / macOS High Sierra 或更高版本）上没有问题；在旧设备或部分 App、网页服务中可能无法打开"
+        ],
+        [
+          "iPhone 中的设置名称",
+          "兼容性最佳",
+          "高效（默认）"
+        ],
+        [
+          "适合的用途",
+          "发给他人、上传到 AI 或网页、打印",
+          "在 iPhone 上保存、节省空间"
+        ]
+      ],
+      "tip": "用这款 App，在发送或交给 AI、网页服务之前把 HEIC 转成 JPEG，保存时把 JPEG 转成 HEIF。转换前可以先对比画质和体积再决定。iPhone 相机的保存格式可在［设置］>［相机］>［格式］中选择。",
+      "sources": [
+        {
+          "title": "Apple 支持：在 Apple 设备上使用 HEIF 或 HEVC 媒体",
+          "url": "https://support.apple.com/zh-cn/116944",
+          "note": "HEIF 的压缩效率高于 JPEG，能在画质相近的情况下节省空间；共享或传输时，如果对方设备不支持 HEIF，照片可能会被转换为 JPEG。"
+        },
+        {
+          "title": "PHILE WEB：iPhone 照片该选 HEIF 还是 JPEG？（2020 年，日文）",
+          "note": "像素数相同时，HEIF 文件的大小约为 JPEG 的一半。"
+        }
+      ]
+    },
+    "T": {
+      "features": "主要功能",
+      "pricing": "价格",
+      "env": "系统要求",
+      "legal": "条款与支持",
+      "price_note": "价格为日本 App Store 的价格，最新价格请在 App Store 中确认。订阅会自动续订，可在 iPhone 的［设置］>［Apple 账户］>［订阅］中取消。",
+      "guide": "界面说明",
+      "updates": "更新信息",
+      "updates_ver": "版本 {v} 的新内容",
+      "updates_others": "其他改进",
+      "appstore": "在 App Store 查看",
+      "rank": "人气第 {n} 名",
+      "soon": "即将推出",
+      "back": "← 返回 App 列表",
+      "f_privacy": "隐私政策（英文）",
+      "f_eula": "使用条款（英文）",
+      "nav_contact": "联系我们"
+    },
+    "whatsnew": [
+      "修复了转换照片时可能丢失相机型号、拍摄参数或位置信息的问题。",
+      "现在可以在转换前查看原图的拍摄信息。",
+      "现在可以从“照片” App 打开本 App。"
+    ]
+  }
+}

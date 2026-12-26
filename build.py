@@ -398,31 +398,46 @@ APPS = [
     {
         "slug": "heifconvert",
         "id": "6449701174",
-        "name": {"ja": "かるフォト", "en": "PhotoSlim"},
-        "full": {"ja": "かるフォト - 写真をきれいに小さく", "en": "PhotoSlim - Beautifully Small"},
-        "tagline": {"ja": "写真をきれいなまま、軽くする。JPEGとHEIFを見くらべて、ちょうどいい画質で保存。",
-                    "en": "Make photos lighter while keeping them looking good: compare JPEG and HEIF and save at just the right quality."},
+        "name": {"ja": "かるフォト", "en": "Photo Compressor"},
+        "full": {"ja": "かるフォト - 写真をきれいに小さく", "en": "Photo Compressor—High Quality"},
+        "tagline": {"ja": "写真を小さくしても、色合いや質感はきれいなまま。元の写真と並べて、変わったところを色で確かめてから保存できます。",
+                    "en": "Make photos smaller and keep them looking great. Compare them with the originals, see changes highlighted in color, and then save."},
         "category": {"ja": "ユーティリティ", "en": "Utilities"},
         "os": {"ja": "iOS 18.0 以降", "en": "iOS 18.0 or later"},
         "features": {
             "ja": [
+                "元の写真と圧縮後のプレビューを左右に並べて比較。片方を拡大すると、もう片方も同じ場所を表示",
+                "変化が見える部分は差分画像に色で表示。タップするとその部分を拡大し、同じ位置で圧縮前後を切り替えられる",
+                "9段階の画質で試しに圧縮し、ファイルサイズと画質の指標（PSNR）をグラフに表示。点をタップすると、その設定での仕上がりを確認できる",
                 "写真ごとに「小さくする／そのまま」のおすすめと、減らせる容量の見込みを表示",
-                "JPEG ⇄ HEIF の相互変換で容量を節約。HEICをJPEGにすれば、AIチャットやWebサービスにもそのまま渡せる",
-                "変換前後を左右に並べたり切り替えたりして画質を確認。違いは色で表示し、拡大している場所は枠でわかる",
-                "複数の画質で試して、容量と画質の関係をグラフで比較。サイズは棒グラフでも見くらべられる",
-                "ファイルサイズ順の並べ替え、形式での絞り込み、スワイプで削除",
-                "変換後に元の写真を自動で削除する設定",
-                "ライト・ダークの表示に対応",
+                "ファイルサイズや削減余地で並べ替え。同じ形式の写真を選んで、画質優先か容量優先で一括変換",
+                "HEICに対応していないWebフォームにはJPEGに変換。容量を小さくしたいときはJPEGからHEIFへ。JPEGやHEIFのまま再圧縮もできる",
+                "「写真」アプリの共有ボタンから、かるフォトで写真を開ける",
+                "変換しても、カメラの機種や撮影設定、位置情報などの撮影情報は引き継がれる。変換前に元の写真の撮影情報も確認できる",
+                "初期設定では元の写真を残し、別の写真として保存。変換後に元の写真を削除する設定も選べる",
             ],
             "en": [
+                "See the original and a compressed preview side by side. Zoom in on one, and the other shows the same spot",
+                "A color map highlights visible changes. Tap a spot to zoom in, then switch between the two versions without losing your place",
+                "Try nine quality settings in one go. A chart shows file size and a measure of image quality (PSNR); tap any point to preview the result",
                 "Each photo gets a shrink-or-keep suggestion with an estimate of how much space you can save",
-                "Convert JPEG ⇄ HEIF to save storage. Turn HEIC into JPEG to hand photos straight to AI chats and web services",
-                "Check quality with side-by-side or toggle before/after previews. Differences show in color, and a frame marks the zoomed area",
-                "Try several quality levels and compare size vs. quality on a graph, plus a bar chart of file sizes",
-                "Sort by file size, filter by format, and swipe to delete",
-                "Option to delete originals automatically after conversion",
-                "Light and dark appearance",
+                "Sort by file size or potential savings. Select photos in the same format and batch-convert them, prioritizing quality or smaller files",
+                "Convert HEIC to JPEG when a form won’t accept HEIC, or JPEG to HEIF for a smaller file. You can also recompress JPEG or HEIF without changing format",
+                "Open photos in Photo Compressor straight from the share button in the Photos app",
+                "Camera details, exposure settings and location carry over when you convert. You can also check the original photo’s metadata before converting",
+                "A separate copy is saved by default, so your original stays. You can also choose to delete originals after conversion",
             ],
+        },
+        "whatsnew": {
+            "version": "3.22",
+            "items": {
+                "ja": ["変換時に、カメラの機種や撮影設定、位置情報などが保存されないことがある不具合を修正しました。",
+                       "変換前に、元の写真の撮影情報を確認できるようになりました。",
+                       "「写真」アプリから、かるフォトを開けるようになりました。"],
+                "en": ["Fixed an issue that could cause converted photos to lose camera details, exposure settings or location data.",
+                       "You can now check the original photo’s metadata before converting it.",
+                       "You can now open the app from the standard Photos app."],
+            },
         },
         "explainer": {
             "title": {"ja": "JPEGとHEIF（HEIC）のちがい", "en": "JPEG vs. HEIF (HEIC)"},
@@ -470,10 +485,10 @@ APPS = [
                           "en": "For the same pixel count, a HEIF file is about half the size of a JPEG."}},
             ],
         },
-        "pricing": {"ja": ["基本無料（1枚ずつの変換・比較・画質の確認は無料。一覧に広告あり）", "Pro 年間プラン ¥200 / 年", "Pro 買い切り ¥500",
-                           "Pro：一括変換・一括削除が無制限、2段階の並べ替え、追加の表示項目、広告なし"],
-                    "en": ["Free (converting one photo at a time, comparing and checking quality are free; ads in the list)", "Pro annual plan: ¥200 / year", "Pro lifetime: ¥500",
-                           "Pro: unlimited bulk convert and delete, two-key sorting, extra list info, no ads"]},
+        "pricing": {"ja": ["基本無料（1枚ずつの比較・計測・変換は無料。一括変換・一括削除は1回につき5枚まで。広告あり）", "Pro 年間プラン ¥200 / 年", "Pro 買い切り ¥500",
+                           "Pro：一括処理の枚数制限なし、2つの条件での並べ替え、一覧の表示項目の追加、広告なし"],
+                    "en": ["Free (compare, measure and convert individual photos; batch convert or delete up to 5 photos at a time; ads)", "Pro annual plan: ¥200 / year", "Pro lifetime: ¥500",
+                           "Pro: no batch limit, sort by two criteria, extra details in the photo list, no ads"]},
     },
     {
         "slug": "gengoseireki",
@@ -1306,7 +1321,8 @@ def explainer_html(a, lang):
                    for rw in x["rows"][lang])
     srcs = "".join(f"""<li><a href="{src['url'][lang]}" target="_blank" rel="noopener">{escape(src['title'][lang])}</a><br>{escape(src['note'][lang])}</li>"""
                    for src in x["sources"])
-    src_label = "出典" if lang == "ja" else "Sources"
+    src_label = {"ja": "出典", "es": "Fuentes", "de": "Quellen", "fr": "Sources", "pt": "Fontes", "ko": "출처",
+                 "zh-Hans": "资料来源", "zh-Hant": "資料來源"}.get(lang, "Sources")
     return f"""
       <div class="explainer">
         <h2 class="section-title small">{escape(x['title'][lang])}</h2>
@@ -1453,6 +1469,19 @@ def load_content_langs(a):
                 for k in ("badge", "pro", "title", "body", "points"):
                     if k in x and k in dx:
                         x[k][lg] = dx[k]
+        if a.get("whatsnew") and "whatsnew" in d:
+            a["whatsnew"]["items"][lg] = d["whatsnew"]
+        x = a.get("explainer")
+        if x and "explainer" in d:
+            dx = d["explainer"]
+            for k in ("title", "lead", "bar_caption", "head", "rows", "tip"):
+                x[k][lg] = dx[k]
+            for b, note in zip(x["bars"], dx["bar_notes"]):
+                b["note"][lg] = note
+            for src, ds in zip(x["sources"], dx["sources"]):
+                src["title"][lg] = ds["title"]
+                src["note"][lg] = ds["note"]
+                src["url"][lg] = ds.get("url", src["url"]["en"])
         for g, dg in zip(a.get("guide", []), d.get("guide", [])):
             for k in ("title", "body", "points"):
                 g[k][lg] = dg[k]
@@ -1523,6 +1552,23 @@ def ai_score_html(a, lang, r):
       <p class="ai-checks-note">{escape(d['checks_note'])}</p>
       <ul class="check-list">{pts}</ul>
     </div>
+  </div>
+</section>
+"""
+
+
+def whatsnew_html(a, lang):
+    """画面写真なしで、最新版の新しい点を箇条書きで出す欄。"""
+    w = a.get("whatsnew")
+    if not w or lang not in w["items"]:
+        return ""
+    t = T[lang]
+    items = "".join(f"<li>{escape(x)}</li>" for x in w["items"][lang])
+    return f"""
+<section class="section updates" id="updates">
+  <div class="wrap">
+    <h2 class="section-title"><span>{t['updates']}</span>{t['updates_ver'].format(v=w['version'])}</h2>
+    <ul class="check-list">{items}</ul>
   </div>
 </section>
 """
@@ -1746,6 +1792,7 @@ def app_content(a, lang, r, langs=None):
 
 {needs_html(a, lang)}
 {release_html(a, lang)}
+{whatsnew_html(a, lang)}
 {updates_html(a, lang, r)}
 {ai_score_html(a, lang, r)}
 {video_html(a, lang, r)}
@@ -2096,11 +2143,11 @@ def build_eula():
   <li>How your data is handled when you change your guardian-shrine (ujigami) setting will be explained in the App.</li>
 </ol>
 
-<h3 id="app-photos">Similar Photo Search / PhotoSlim</h3>
+<h3 id="app-photos">Similar Photo Search / Photo Compressor</h3>
 <ol>
   <li>Photos are deleted the same way as in the iOS Photos app: they move to Recently Deleted and are permanently removed after a period of time (usually 30 days), after which they cannot be recovered.</li>
   <li>Similarity scores are a guide only. Please check the photos yourself before deleting them.</li>
-  <li>If the PhotoSlim setting to delete originals after conversion is on, the original photos are deleted once conversion finishes. Converted photos may differ from the originals in image quality and metadata.</li>
+  <li>If the Photo Compressor setting to delete originals after conversion is on, the original photos are deleted once conversion finishes. Converted photos may differ from the originals in image quality and metadata.</li>
 </ol>
 
 <h3 id="app-fishing">Angler's Unit Converter</h3>
