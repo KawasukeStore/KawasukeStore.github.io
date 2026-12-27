@@ -104,6 +104,17 @@
       ],
       "saleEnd": "2027-01-03",
       "saleStart": "2027-01-01"
+    },
+    "sanpaikiroku": {
+      "appName": "参拝記録",
+      "banner": {
+        "en": "Sale now on! Premium plan is on sale.",
+        "ja": "ただいまキャンペーン中！プレミアムプランがセール中です"
+      },
+      "comment": "セール未実施。実施時は saleStart/saleEnd（端末ローカル日付）と notifications（初日と最終日の14:00、dateTimeLocal）を設定してください。",
+      "notifications": [],
+      "saleEnd": "",
+      "saleStart": ""
     }
   },
   "comment": "セール告知の設定ファイル。アプリは起動時にこのファイルを取得し、未購入ユーザーにのみ通知を予約し、期間中はバナーを表示します。セールを止めるときは apps を空 {} にしてください。日時は端末のローカル時刻です。",
